@@ -1,4 +1,4 @@
-Welcome to the Bootstrap Project wiki!
+![Mountain](C:\Users\Rahu\Desktop\html\bootstrap file\bootstrap webpages)Welcome to the Bootstrap Project wiki!
 
 <!DOCTYPE html>
 <html lang="en">
@@ -36,7 +36,7 @@ Welcome to the Bootstrap Project wiki!
 <div class="container">
   <h2>Rounded Corners</h2>
   
-  <img src="m.jpg" class="img-rounded" alt="Cinque Terre" width="304" height="236">
+  <img src="![mountain](m.jpg)" class="img-rounded" alt="mountain" width="304" height="236">
 </div>
 
 
