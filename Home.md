@@ -1,4 +1,4 @@
-![Mountain](C:\Users\Rahu\Desktop\html\bootstrap file\bootstrap webpages)Welcome to the Bootstrap Project wiki!
+
 
 <!DOCTYPE html>
 <html lang="en">
